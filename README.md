@@ -492,6 +492,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 
 * [Notion AI](https://www.notion.so/product/ai) — built into Notion docs.
 * [Granola](https://www.granola.ai/) ⭐ — AI meeting notes; current favorite.
+* [ReMynd](https://remyndai.com/) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 * [Otter.ai](https://otter.ai/) — meeting transcription veteran.
 * [Reclaim.ai](https://reclaim.ai/) — calendar AI scheduling.
 * [Motion](https://www.usemotion.com/) — AI task and calendar planner.
