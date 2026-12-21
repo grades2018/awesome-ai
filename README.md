@@ -395,6 +395,7 @@ Contributions welcome — open a PR or [start a discussion](https://github.com/h
 * [**Build a Large Language Model (From Scratch)**](https://www.manning.com/books/build-a-large-language-model-from-scratch) — *Sebastian Raschka* — pedagogical GPT build.
 * [**Hands-On Large Language Models**](https://www.oreilly.com/library/view/hands-on-large-language/9781098150952/) — *Jay Alammar & Maarten Grootendorst*.
 * [**Designing Machine Learning Systems**](https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/) — *Chip Huyen* — production ML.
+- [ImagineYourBook](https://www.imagineyourbook.com/): AI book drafting studio for full-length text books (5k to 120k words) with cover design, manuscript rewrite, series story bible, and Word/EPUB/Markdown export ($0 7-day trial with card, then $24.99/mo).
 
 ### Books — Foundations
 
